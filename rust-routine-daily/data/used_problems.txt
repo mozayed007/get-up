@@ -173,3 +173,7 @@ find-subtree-sizes-after-changes
 count-of-smaller-numbers-after-self
 deep-ml-problem-57
 deep-ml-problem-130
+design-ride-sharing-system
+smallest-unique-subarray
+deep-ml-problem-119
+deep-ml-problem-101

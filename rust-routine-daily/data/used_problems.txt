@@ -179,3 +179,5 @@ deep-ml-problem-119
 deep-ml-problem-101
 product-of-the-last-k-numbers
 deep-ml-problem-153
+count-bowl-subarrays
+deep-ml-problem-75

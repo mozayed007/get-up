@@ -181,3 +181,5 @@ product-of-the-last-k-numbers
 deep-ml-problem-153
 count-bowl-subarrays
 deep-ml-problem-75
+maximum-enemy-forts-that-can-be-captured
+deep-ml-problem-86

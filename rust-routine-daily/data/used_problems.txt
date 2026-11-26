@@ -183,3 +183,5 @@ count-bowl-subarrays
 deep-ml-problem-75
 maximum-enemy-forts-that-can-be-captured
 deep-ml-problem-86
+stone-removal-game
+deep-ml-problem-79

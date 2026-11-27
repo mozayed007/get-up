@@ -185,3 +185,5 @@ maximum-enemy-forts-that-can-be-captured
 deep-ml-problem-86
 stone-removal-game
 deep-ml-problem-79
+remove-letter-to-equalize-frequency
+deep-ml-problem-80

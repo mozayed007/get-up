@@ -187,3 +187,6 @@ stone-removal-game
 deep-ml-problem-79
 remove-letter-to-equalize-frequency
 deep-ml-problem-80
+maximum-number-of-items-from-sale-ii
+strange-printer
+deep-ml-problem-127

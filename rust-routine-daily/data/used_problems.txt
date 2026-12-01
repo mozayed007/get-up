@@ -195,3 +195,5 @@ process-restricted-friend-requests
 deep-ml-problem-49
 unique-morse-code-words
 deep-ml-problem-58
+ugly-number-iii
+deep-ml-problem-76

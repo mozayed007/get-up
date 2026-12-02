@@ -197,3 +197,5 @@ unique-morse-code-words
 deep-ml-problem-58
 ugly-number-iii
 deep-ml-problem-76
+smallest-string-with-swaps
+deep-ml-problem-72

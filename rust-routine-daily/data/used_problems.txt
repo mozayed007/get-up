@@ -201,3 +201,6 @@ smallest-string-with-swaps
 deep-ml-problem-72
 first-matching-character-from-both-ends
 deep-ml-problem-183
+resulting-string-after-adjacent-removals
+find-a-good-subset-of-the-matrix
+deep-ml-problem-37

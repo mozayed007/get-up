@@ -204,3 +204,6 @@ deep-ml-problem-183
 resulting-string-after-adjacent-removals
 find-a-good-subset-of-the-matrix
 deep-ml-problem-37
+minimum-moves-to-reach-target-score
+valid-arrangement-of-pairs
+deep-ml-problem-51

@@ -209,3 +209,5 @@ valid-arrangement-of-pairs
 deep-ml-problem-51
 minimum-number-of-food-buckets-to-feed-the-hamsters
 deep-ml-problem-10
+minimum-average-difference
+deep-ml-problem-24

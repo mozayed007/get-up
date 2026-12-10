@@ -213,3 +213,5 @@ minimum-average-difference
 deep-ml-problem-24
 two-out-of-three
 deep-ml-problem-7
+power-of-three
+deep-ml-problem-43

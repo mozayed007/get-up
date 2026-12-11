@@ -215,3 +215,5 @@ two-out-of-three
 deep-ml-problem-7
 power-of-three
 deep-ml-problem-43
+count-prefix-and-suffix-pairs-i
+deep-ml-problem-89

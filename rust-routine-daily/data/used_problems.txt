@@ -220,3 +220,6 @@ deep-ml-problem-89
 maximum-product-of-three-elements-after-one-replacement
 longest-palindromic-path-in-graph
 deep-ml-problem-11
+knight-dialer
+design-skiplist
+deep-ml-problem-32

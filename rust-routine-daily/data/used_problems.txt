@@ -225,3 +225,5 @@ design-skiplist
 deep-ml-problem-32
 divide-a-string-into-groups-of-size-k
 deep-ml-problem-90
+find-all-groups-of-farmland
+deep-ml-problem-96

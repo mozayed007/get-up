@@ -227,3 +227,5 @@ divide-a-string-into-groups-of-size-k
 deep-ml-problem-90
 find-all-groups-of-farmland
 deep-ml-problem-96
+final-array-state-after-k-multiplication-operations-i
+deep-ml-problem-34

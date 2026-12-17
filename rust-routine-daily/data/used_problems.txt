@@ -229,3 +229,5 @@ find-all-groups-of-farmland
 deep-ml-problem-96
 final-array-state-after-k-multiplication-operations-i
 deep-ml-problem-34
+longest-arithmetic-sequence-after-changing-at-most-one-element
+deep-ml-problem-31

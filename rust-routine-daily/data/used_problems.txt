@@ -231,3 +231,5 @@ final-array-state-after-k-multiplication-operations-i
 deep-ml-problem-34
 longest-arithmetic-sequence-after-changing-at-most-one-element
 deep-ml-problem-31
+reverse-string
+deep-ml-problem-154

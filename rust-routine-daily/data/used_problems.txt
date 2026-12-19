@@ -233,3 +233,6 @@ longest-arithmetic-sequence-after-changing-at-most-one-element
 deep-ml-problem-31
 reverse-string
 deep-ml-problem-154
+binary-trees-with-factors
+minimum-cost-to-partition-a-binary-string
+deep-ml-problem-124

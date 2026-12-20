@@ -236,3 +236,6 @@ deep-ml-problem-154
 binary-trees-with-factors
 minimum-cost-to-partition-a-binary-string
 deep-ml-problem-124
+sum-of-subarray-ranges
+delete-duplicate-folders-in-system
+deep-ml-problem-152

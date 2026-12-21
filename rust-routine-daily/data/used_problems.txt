@@ -239,3 +239,5 @@ deep-ml-problem-124
 sum-of-subarray-ranges
 delete-duplicate-folders-in-system
 deep-ml-problem-152
+find-eventual-safe-states
+deep-ml-problem-82

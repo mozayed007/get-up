@@ -241,3 +241,5 @@ delete-duplicate-folders-in-system
 deep-ml-problem-152
 find-eventual-safe-states
 deep-ml-problem-82
+minimum-deletions-for-at-most-k-distinct-characters
+deep-ml-problem-54

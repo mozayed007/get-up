@@ -245,3 +245,5 @@ minimum-deletions-for-at-most-k-distinct-characters
 deep-ml-problem-54
 distance-between-bus-stops
 deep-ml-problem-18
+bulb-switcher
+deep-ml-problem-29

@@ -247,3 +247,5 @@ distance-between-bus-stops
 deep-ml-problem-18
 bulb-switcher
 deep-ml-problem-29
+valid-palindrome
+deep-ml-problem-56

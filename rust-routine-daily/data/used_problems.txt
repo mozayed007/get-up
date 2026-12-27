@@ -252,3 +252,6 @@ deep-ml-problem-56
 maximum-product-of-first-and-last-elements-of-a-subsequence
 number-of-ways-to-assign-edge-weights-ii
 deep-ml-problem-48
+separate-squares-i
+largest-rectangle-in-histogram
+deep-ml-problem-143

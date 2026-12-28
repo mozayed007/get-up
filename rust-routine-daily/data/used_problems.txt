@@ -255,3 +255,5 @@ deep-ml-problem-48
 separate-squares-i
 largest-rectangle-in-histogram
 deep-ml-problem-143
+check-if-bitwise-or-has-trailing-zeros
+deep-ml-problem-81

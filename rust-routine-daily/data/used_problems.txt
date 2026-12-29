@@ -257,3 +257,5 @@ largest-rectangle-in-histogram
 deep-ml-problem-143
 check-if-bitwise-or-has-trailing-zeros
 deep-ml-problem-81
+longest-nice-substring
+deep-ml-problem-161

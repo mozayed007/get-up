@@ -259,3 +259,5 @@ check-if-bitwise-or-has-trailing-zeros
 deep-ml-problem-81
 longest-nice-substring
 deep-ml-problem-161
+kth-distinct-string-in-an-array
+deep-ml-problem-128

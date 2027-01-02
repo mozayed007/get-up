@@ -265,3 +265,6 @@ count-number-of-maximum-bitwise-or-subsets
 deep-ml-problem-68
 first-bad-version
 deep-ml-problem-19
+maximum-distance-in-arrays
+shortest-path-visiting-all-nodes
+deep-ml-problem-17
